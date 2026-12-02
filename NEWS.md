@@ -1,5 +1,11 @@
 # News / Release Notes
 
+## 2.8.2
+
+_2026-Dec-02_
+
+- [Bundle Bootstrap CSS instead of loading from CDN](https://github.com/pacificclimate/plan2adapt-v2/pull/295)
+
 ## 2.8.1
 
 _2026-Oct-27_
